@@ -1,0 +1,6 @@
+@Day8WebAPI_HostAddress = http://localhost:5251
+
+GET {{Day8WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
